@@ -1,7 +1,29 @@
 {
-  "version": "1.23.3",
-  "url": "https://github.com/sonicappwork2811-creator/khayat-plus-download/releases/latest/download/khayat-plus-arm64.apk",
-  "size": 27010783,
-  "sha256": "16a8a5bbe4248c34d177fe540048bd856509b38f2efade4f908c255a282f29d5",
-  "notes": "التنزيل بقى في مجلد التطبيق الدائم مش الكاش، والاستكمال بيشتغل فعلاً (identity + 206) فمافيش رجوع لصفر، وبوابة تنزيل واحدة من غير إعادة محاولة صامتة."
+  "version": "1.24.1",
+  "url": "https://github.com/sonicappwork2811-creator/khayat-plus-download/releases/latest/download/khayat-plus-universal.apk",
+  "size": 46773236,
+  "sha256": "6969c8193dd22749ddf797753ac42ada1365b64a9a3ee8df89ab8a51a0504917",
+  "code": 4031,
+  "notes": "شاشة تحديث بتوريك اللي هيتغير قبل أي تنزيل، وزرار «مش دلوقتي» يخليك في حالك أسبوع، وإشعار واحد لكل إصدار. ومعاها: أسماء وأسعار أوضح في الوضع الليلي، وسعر نوع القطعة بلمسة واحدة، والعميل من جهات الاتصال.",
+  "changelog": [
+    "سعر نوع القطعة بقى لمسة واحدة على السعر",
+    "اختَر العميل من جهات الاتصال بدل ما تكتب اسمه ورقمه",
+    "الأسماء والأسعار أوضح في الوضع الليلي، ومفيش كلام بيتقطع",
+    "لو القطعة لشخص تاني اكتب اسمه في ملاحظات الطلب",
+    "التحديث بيوريك اللي هيتغير قبل ما تنزّل"
+  ],
+  "files": {
+    "arm64": {
+      "url": "https://github.com/sonicappwork2811-creator/khayat-plus-download/releases/latest/download/khayat-plus-arm64.apk",
+      "size": 27544263,
+      "sha256": "e528c94bdf18a4a3ff314029fa7db58af2562e1be1f946784660b5d6bbb2cf5a",
+      "code": 6031
+    },
+    "universal": {
+      "url": "https://github.com/sonicappwork2811-creator/khayat-plus-download/releases/latest/download/khayat-plus-universal.apk",
+      "size": 46773236,
+      "sha256": "6969c8193dd22749ddf797753ac42ada1365b64a9a3ee8df89ab8a51a0504917",
+      "code": 4031
+    }
+  }
 }
