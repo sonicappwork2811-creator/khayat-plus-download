@@ -1,1 +1,7 @@
-{"version": "1.23.0", "url": "https://github.com/sonicappwork2811-creator/khayat-plus-download/releases/latest/download/khayat-plus-arm64.apk", "size": 26944753, "sha256": "3f8a1ea9fcd1a455cdefbd398e9a675c0792a367089cbecfd9b5728ee7d4d323", "notes": "اختيار العميل من جهات الاتصال في شاشة الطلب. تخصيص خانات المقاسات لكل نوع ثوب: إضافة وحذف وتسمية وترتيب بالسحب وإخفاء ورجوع للافتراضي، والتخصيص بيتضمن في النسخة الاحتياطية."}
+{
+  "version": "1.23.2",
+  "url": "https://github.com/sonicappwork2811-creator/khayat-plus-download/releases/latest/download/khayat-plus-arm64.apk",
+  "size": 27010770,
+  "sha256": "6bf0a26dd26c3b1fd15fd91de4ce26862badbbabbf2c3c6efd5d4b8e5ad009c7",
+  "notes": "شاشة تحديث كاملة بنسبة وسرعة وحالات واضحة. التنزيل بيكمّل من نفس النقطة بعد انقطاع الشبكة أو قفل التطبيق، وبيتحقق من بصمة الملف قبل التثبيت، وبيتحدّث تلقائيًا في الخلفية ويقولك لما يبقى جاهز. الترخيص بقى مربوط بمعرّف التطبيق ومفتاحين (القديم والجديد)."
+}
