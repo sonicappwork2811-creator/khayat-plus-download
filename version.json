@@ -1,10 +1,10 @@
 {
-  "version": "1.24.2",
+  "version": "1.24.3",
   "url": "https://github.com/sonicappwork2811-creator/khayat-plus-download/releases/latest/download/khayat-plus-universal.apk",
-  "size": 46806079,
-  "sha256": "580cf02b51a2099e4cdacc8f30839d6f08eb5c42c9b4a41a52a0f2a27199732b",
-  "code": 4032,
-  "notes": "التحديث بيتأكد من الملف قبل التثبيت، وزرار نزّله من المتصفح، وملخّص حساب في خطوة الدفع.",
+  "size": 46806247,
+  "sha256": "96e58477531a88547a4443aced6e5645ae2ec661a07e744ab035b30fd64792fd",
+  "code": 4033,
+  "notes": "تواصل مع خدمة العملاء من الإعدادات: بيفتح واتساب على 01033464242 برسالة جاهزة فيها اسم المحل.",
   "changelog": [
     "سعر نوع القطعة بقى لمسة واحدة على السعر",
     "اختَر العميل من جهات الاتصال بدل ما تكتب اسمه ورقمه",
@@ -12,20 +12,21 @@
     "لو القطعة لشخص تاني اكتب اسمه في ملاحظات الطلب",
     "التحديث بيتأكد من الملف قبل ما يقول «جاهز»، ولو ناقص ما بيتثبتش",
     "فيه زرار «نزّله من المتصفح» لو النت ضعيف",
-    "ملخّص حساب أعلى خطوة الدفع: إجمالي الطلب، الخصم، الدفعة، المتبقي"
+    "ملخّص حساب أعلى خطوة الدفع: إجمالي الطلب، الخصم، الدفعة، المتبقي",
+    "تواصل مع خدمة العملاء من الإعدادات: بيفتح واتساب برسالة جاهزة"
   ],
   "files": {
     "arm64": {
       "url": "https://github.com/sonicappwork2811-creator/khayat-plus-download/releases/latest/download/khayat-plus-arm64.apk",
-      "size": 27544327,
-      "sha256": "36c456574ee43527fa4321e47d8b06a03ce68020b7059234c528b0427f0aea60",
-      "code": 6032
+      "size": 27544504,
+      "sha256": "912d9dbe19cd043720d3fbecbaee2bb15860ab8e6f64114068cf73049d1d0fcc",
+      "code": 6033
     },
     "universal": {
       "url": "https://github.com/sonicappwork2811-creator/khayat-plus-download/releases/latest/download/khayat-plus-universal.apk",
-      "size": 46806079,
-      "sha256": "580cf02b51a2099e4cdacc8f30839d6f08eb5c42c9b4a41a52a0f2a27199732b",
-      "code": 4032
+      "size": 46806247,
+      "sha256": "96e58477531a88547a4443aced6e5645ae2ec661a07e744ab035b30fd64792fd",
+      "code": 4033
     }
   }
 }
